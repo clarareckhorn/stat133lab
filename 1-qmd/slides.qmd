@@ -1,0 +1,149 @@
+---
+title: "Lab 2"
+subtitle: Default Quarto Markdown files
+format: revealjs
+---
+
+# Agenda
+
+1.  Intro
+2.  Review of lecture concepts
+3.  QMD Files
+4.  Time to work in groups on Pub1 + Questions
+
+::: notes
+Goal of this lab:
+
+\- Get comfortable with Quarto (.qmd) structure
+
+\- Review key lecture ideas
+
+\- Help get started with Pub1
+:::
+
+# Intro
+
+## Important Announcements:
+
+-   Due tonight: Pub1
+-   No PS due this week
+-   Next week: Quiz 1
+
+## Icebreakers
+
+{{\< countdown "7:00" top=0 right=0 \>}
+
+Pick any of these questions to discuss with your group:
+
+-   Would you rather be able to speak any language or be able to talk to animals
+
+-   Would you delete all your social media if you got paid \$1,000?
+
+-   Which is harder: writing code or writing essays?\
+
+::: notes
+Encourage everyone to speak at least once. Walk around the room to check engagement.
+:::
+
+# Review of lecture concepts {.smaller}
+
+What is a vector?
+
+-   A vector is an ordered collection of values
+
+-   All elements must be the same type
+
+-   Examples:
+
+    -   Numeric: `c(1, 2, 3)`
+
+    -   Character: `c("a", "b", "c")`
+
+    -   Logical: `c(TRUE, FALSE, TRUE)`
+
+## Creating Vectors
+
+Common ways to create vectors:
+
+-   `c()` — combine values
+
+-   `:` — sequences of integers
+
+-   `seq()` — custom sequences
+
+-   `rep()` — repeated values
+
+# What is Markdown?
+
+Lightweight markup language with simple syntax for creating formatted text (like headings, bold, lists, links) from plain text
+
+# What is a QMD file?
+
+Quarto Markdown (QMD) files are:
+
+-   A plain-text file, similar to Jupyter Notebooks
+
+-   Combines:
+
+    -   Code
+
+    -   Output
+
+    -   Explanations
+
+-   Used in this class anytime you write code (projects, pubs, etc)
+
+## Why use them?
+
+-   Code + explanation in one place
+
+-   Reproducibility
+
+-   Clean, professional output
+
+-   Industry and research standard
+
+## Anatomy of a QMD
+
+1.  YAML header (top) - controls title, author, output format, style
+
+2.  Text (Markdown) - headings, paragraphs, lists, links
+
+3.  Code chunks - Runs when you render, output appears below the chunk
+
+
+## Source vs Visual Mode
+
+QMDs can be edited using two modes: \
+Source mode: ![](images/qmd_source.png) 
+
+## Source vs Visual Mode
+And visual mode: ![](images/qmd_visualmode.png)
+
+::: notes
+Could do an engagement check here by asking students to switch to visual mode on their laptops or asking why you might use visual over source mode.
+:::
+
+## Rendering a QMD
+
+Options: \
+- Click the **Preview** button in Positron \
+- Click the **Render** button in RStudio \
+- In terminal, enter `quarto render your_file.qmd` \
+
+If there are errors, they will show up in the console.
+
+# Time to Work on Pub1
+
+{{< countdown "15:00" top=0 right=0 >}}
+
+** Add assignment instructions here **
+
+-   Will be turned in **via QuartoDocs**.
+-   Please code along on your laptop.
+
+::: notes
+Give students 15 minutes to work on their pub and walk around to help.
+:::
+
+## Questions?

@@ -1,0 +1,14 @@
+---
+title: "Test File"
+subtitle: to show QMD structure
+author: STAT133
+---
+
+# This is a test file
+
+This file is created to demonstrate the structure of a Quarto Markdown (.qmd) file.
+
+```{r}
+# Sample R code chunk
+numbers <- c(1, 2, 3, 4, 5)
+```
